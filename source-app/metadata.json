@@ -1,0 +1,6 @@
+{
+  "name": "مُطابق الهندسة الصوتية الذكي — Audio Clone Studio",
+  "description": "استوديو هندسة صوتية ذكي يعمل محلياً عبر Web Audio API لتحليل بصمة الصوت المرجعي ومطابقتها على تسجيلاتك وتصديرها بجودة استوديو للأندرويد.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
